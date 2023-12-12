@@ -1,6 +1,6 @@
 {
   "name": "@raizen-energy/nestjs-appconfig",
-  "version": "1.0.0",
+  "version": "10.0.0",
   "description": "NestJS integration with AWS AppConfig feature toggles.",
   "license": "NONE",
   "repository": {
