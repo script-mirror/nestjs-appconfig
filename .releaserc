@@ -5,9 +5,6 @@
     "plugins": [
         "@semantic-release/commit-analyzer",
         "@semantic-release/release-notes-generator",
-        "@semantic-release/changelog",
-        "@colbyfayock/semantic-release-pnpm",
-        "@semantic-release/git",
-        "@semantic-release/github"
+        "@semantic-release/changelog"
     ]
 }
