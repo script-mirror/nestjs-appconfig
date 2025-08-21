@@ -8,11 +8,11 @@ receive any AWS keys. You are welcome to implement this feature and send a PR!
 ## Installation
 
 ```sh
-# Make sure you are authenticated in the @raizen scope first:
-npm login --scope=@raizen-energy --registry=https://npm.pkg.github.com
+# Make sure you are authenticated in the @wx scope first:
+npm login --scope=@wx-middle --registry=https://npm.pkg.github.com
 
 # Install the package
-pnpm add @raizen-energy/nestjs-appconfig
+pnpm add @wx-middle/nestjs-appconfig
 ```
 
 ## Usage
@@ -21,7 +21,7 @@ Load this module in your NestJS application:
 
 ```ts
 import { Module } from '@nestjs/common';
-import { FeatureToggleModule } from '@raizen-energy/nestjs-appconfig';
+import { FeatureToggleModule } from '@wx-middle/nestjs-appconfig';
 
 @Module({
   imports: [
@@ -58,7 +58,7 @@ Inject and use the feature toggle service:
 
 ```ts
 import { Injectable } from '@nestjs/common';
-import { FeatureToggleService } from '@raizen-energy/nestjs-appconfig';
+import { FeatureToggleService } from '@wx-middle/nestjs-appconfig';
 
 @Injectable()
 export class YourService {
